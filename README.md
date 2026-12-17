@@ -3,7 +3,7 @@
 
 Medical student (VNMU) building applied AI systems, deterministic clinical verification harnesses, MCP tool servers, FastAPI backends, real-time tracking pipelines, and programmatic guardrails for CLI agents.
 
-| Project | Highlights | Stack | Satus |
+| Project | Highlights | Stack | Status |
 | :--- | :--- | :--- | :--- |
 | **[paracelsus-harness](https://github.com/razin-core/paracelsus-harness)** | Deterministic clinical verification harness (`v0.3.3`, non-diagnostic / `HAI-DEF`) — 3-gate grounding/units/physiology pipeline (`G0.3.1`), Targeted Repair (`K=2`) + `Partial Freeze`, `PARTIAL` `answer_bounds` + 0-LLM clinician resume, 20 verified calculators (`542` tests); on `MedCalc-Bench-Verified` (`N=240`) achieves `0.0% FAR / 100.0% AoA` on `26B-A4B` (`strict_clinical`), `12/12` OOD Gate-3 recall, in-process `LiteRT-LM` (`5.00 GiB` ARM64 CPU), and optional `Evidence Workbench UI` (Replay/Live, `EN/UK/RU`, 0-LLM Auto-Suggest) | `Python`, `Pydantic v2`, `LiteRT-LM`, `llama.cpp`, `React/TS` | [![CI](https://github.com/razin-core/paracelsus-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/razin-core/paracelsus-harness/actions/workflows/ci.yml) <br>[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25334292.svg)](https://doi.org/10.5281/zenodo.25334292) |
 | **[krokflow](https://github.com/razin-core/krokflow)** | Production KROK-1 / ЄДКІ exam platform ([live](https://krokflow.pp.ua), 2,570 verified Qs) — offline clinical triggers (0 runtime LLM spend), `FTS5` + `SM-2`, exam timers, PWA, automated SQLite backups | `FastAPI`, `SQLite WAL/FTS5`, `Pytest` | [![CI](https://github.com/razin-core/krokflow/actions/workflows/ci.yml/badge.svg)](https://github.com/razin-core/krokflow/actions/workflows/ci.yml) |
